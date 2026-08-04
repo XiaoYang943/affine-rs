@@ -1,0 +1,22 @@
+[package]
+name = "affine-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "BSD-3-Clause"
+description = "Two-dimensional affine transformations for Rust"
+readme = "README.md"
+keywords = ["affine", "transformation", "matrix", "gis", "geospatial"]
+categories = ["science::geo", "mathematics"]
+
+[lib]
+name = "affine_rs"
+path = "src/lib.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
+
